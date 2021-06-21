@@ -41,7 +41,8 @@ Extension Ascension, a ProductHunt clone, highlights the best VSC extensions on 
 
 ## 6.Comments on products
 1. Each product has a comment section
-2. Users will be able to:
-         * Create comments
-         * Edit comments
-         * Delete comments
+2. Users will be able to
+      * Create Comments
+      * Delete Comments
+      * Edit Comments
+
