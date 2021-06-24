@@ -11,6 +11,7 @@
 ***
 ### /signup-page
 > This page displays a form for taking in name, username, email and password/confirm password that will redirect you to the home page on submit. 
+  * post
 ***
 ### /profile/:id/
 > This page will have products by user.
