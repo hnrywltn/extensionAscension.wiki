@@ -80,7 +80,7 @@
 
 ## product list page
 
-  * Given that I'm at the / route as a signed in user
+  1. Given that I'm at the / route as a signed in user
     * I will see a list of Extensions
     * There will be a section of the Top 5 (or ascended extensions)
     * There will be a section of the next ten highest voted extensions
@@ -92,7 +92,7 @@
         * A comments section
           * Clicking any of these options will take you to their respective addresses
  
-  * Given that I'm at the / as guest user
+  2. Given that I'm at the / as guest user
     * There will be a sample preview of the top ten apps
       * You will be able to see:
         * The preview Summary
