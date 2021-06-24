@@ -4,6 +4,7 @@
 
 ### /
 > This page displays 10 products and gives you the option to either log-in or sign-up.
+
 ***
 ### /log-in
 > This page displays a form for taking in username and password that will redirect you to the home page on submit. 
@@ -20,4 +21,5 @@
   * /product/:id/comment
     * post
 ***
-
+### /product/:id
+> This shows a specific product with all related comments.
