@@ -7,11 +7,14 @@
 
 ***
 ### /log-in
-> This page displays a form for taking in username and password that will redirect you to the home page on submit. 
+> This page displays a form for taking in username and password that will redirect you to the home page on submit.
+  * get/log-in
+  * post/log-in
 ***
 ### /signup-page
 > This page displays a form for taking in name, username, email and password/confirm password that will redirect you to the home page on submit. 
-  * post
+  * get/sign-up
+  * post/sign-up 
 ***
 ### /profile/:id/
 > This page will have products by user.
