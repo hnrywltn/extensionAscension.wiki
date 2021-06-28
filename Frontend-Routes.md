@@ -8,13 +8,13 @@
 ***
 ### /log-in
 > This page displays a form for taking in username and password that will redirect you to the home page on submit.
-  * get/log-in
-  * post/log-in
+  * get /users/log-in
+  * post /users/log-in
 ***
-### /signup-page
+### /register
 > This page displays a form for taking in name, username, email and password/confirm password that will redirect you to the home page on submit. 
-  * get/sign-up
-  * post/sign-up 
+  * get /users/register
+  * post /users/register 
 ***
 ### /profile/:id/
 > This page will have products by user.
